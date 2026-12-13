@@ -1,0 +1,21 @@
+VCD info: dumpfile wave.vcd opened for output.
+case_id | r e a b | exp obs | notes
+T01	|0 0 0 0    0   0| normal inactive
+T02	|0 0 0 1    0   0| normal inactive
+T03	|0 0 1 0    0   0| normal inactive
+T04	|0 0 1 1    0   0| normal inactive
+T05	|0 1 0 0    0   0| normal active
+T06	|0 1 0 1    0   0| normal active
+T07	|0 1 1 0    0   0| normal active
+T08	|0 1 1 1    1   1| normal active
+T09	|1 0 0 0    0   0| reset
+T10	|1 0 0 1    0   0| reset
+T11	|1 0 1 0    0   0| reset
+T12	|1 0 1 1    0   0| reset
+T13	|1 1 0 0    0   0| reset
+T14	|1 1 0 1    0   0| reset
+T15	|1 1 1 0    0   0| reset
+T16	|1 1 1 1   0   0| reset
+T17	|0 1 1 x   x   x| Invalid or missing input
+T18_SYN	|0 1 2 1 ERR -| SYNTHETIC: Constraint violation (outside {0,1})
+controller_logic_tb.v:121: $finish called at 106 (1s)
